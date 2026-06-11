@@ -2,6 +2,9 @@ baseURL = 'https://abstractionjackson.com'
 languageCode = 'en-us'
 title = 'abstractionjackson'
 
+[security]
+  allowContent = ['.*']
+
 [menu]
 [[menu.main]]
     name = "Portfolio"

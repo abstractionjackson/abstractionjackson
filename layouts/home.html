@@ -11,7 +11,7 @@
         <img
           class="hero-video"
           src="{{ .media_url }}"
-          alt="Animated Ex Libris demo"
+          alt="Animated BJJ Journal demo"
         />
         <div class="hero-bio">{{ .subheading | markdownify }}</div>
       </div>
@@ -27,7 +27,7 @@
 {{ $latestPosts := first 6 (where site.RegularPages "Section" "portfolio").ByDate.Reverse }}
 <section class="latest-posts">
   <header>
-    <h2>Lastest Posts</h2>
+    <h2>Latest Posts</h2>
   </header>
   <div class="latest-posts-grid">
     {{ range $latestPosts }}
