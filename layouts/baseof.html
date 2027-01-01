@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ site.Title }}</title>
+    {{ with resources.Get "css/main.css" | minify | fingerprint }}
+        <link rel="stylesheet" href="{{ .RelPermalink }}">
+    {{ end }}
+</head>
+<body>
+    {{ if .Page.Params.announcement }}
+        {{ partial "announcement.html" .Page.Params.announcement }}
+    {{ end }}
+    {{ block "main" . }}{{ end }}
+</body>
+</html>
