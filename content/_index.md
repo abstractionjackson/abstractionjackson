@@ -1,5 +1,4 @@
 +++
-date = '2026-01-06T12:54:18-08:00'
-draft = false
-title = 'abstractionjackson'
+announcement = "The site will begin again Jan. 1st, 2027. Please stay tuned."
 +++
+

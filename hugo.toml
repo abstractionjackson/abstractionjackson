@@ -1,17 +1,3 @@
-baseURL = 'https://abstractionjackson.com'
-languageCode = 'en-us'
-title = 'abstractionjackson'
-
-[security]
-  allowContent = ['.*']
-
-[menu]
-[[menu.main]]
-    name = "Portfolio"
-    url = "/portfolio"
-    weight = 1
-
-[[menu.main]]
-    name = "Resume"
-    url = "/resume"
-    weight = 2
+baseURL = 'https://abstractionjackson.com/'
+locale = 'en-us'
+title = 'ABSTRACTION JACKSON (DOT) COM'
