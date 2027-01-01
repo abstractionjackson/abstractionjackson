@@ -2,5 +2,15 @@
 <main>
     <h1>abstractionjackson</h1>
     <p><i>San Francisco Software Engineer</i></p>
+    <section id="posts">
+        <header>
+            <h2>Posts</h2>
+        </header>
+        <ul>
+            {{ range where .Site.RegularPages "Section" "post" }}
+            <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+            {{ end }}
+        </ul>
+    </section>
 </main>
 {{ end }}

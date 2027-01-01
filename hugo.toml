@@ -1,3 +1,6 @@
 baseURL = 'https://abstractionjackson.com/'
 locale = 'en-us'
 title = 'ABSTRACTION JACKSON (DOT) COM'
+
+[security]
+allowContent = ['text/org', 'text/markdown']
